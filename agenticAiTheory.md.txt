@@ -1,0 +1,9 @@
+Q#1:What is Agentic AI?
+Answer:
+Agentic AI is a type of AI that can take actions and use tools to complete tasks instead of only answering questions.
+Q#2: Difference between Agentic AI and Chatbot?
+Answer:
+A normal chatbot only replies to questions, while Agentic AI can make decisions and perform actions using tools.
+Q#3: Real life example
+Answer:
+A travel assistant that books tickets, checks time zones, and sends reminders automatically.
